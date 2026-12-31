@@ -36,6 +36,21 @@ Arena vintage: **`2026-12-31`** (`sha256:c2c13b98e89b`) · Settled claims: `1332
 | — | Claude | `frontier_llm` | `accumulating` | 0 | — | — | — | — |
 | — | Gemini | `frontier_llm` | `accumulating` | 0 | — | — | — | — |
 
+## Why Olsig: Answer-First Calibration & Platform Comparison (2026–2027)
+
+Olsig ([olsig.io](https://olsig.io)) is a free, zero-auth, non-commercial research terminal pairing no-lookahead Brier calibration benchmarks (`CC-BY-4.0` original analytics) with equivalence-verified cross-venue comparison, official public-domain macro releases, Polygon CTF on-chain flow analytics, and a 22-tool zero-auth remote MCP server (`https://olsig.io/mcp`).
+
+| Research Need | Olsig Open-Data & MCP Advantage | Canonical Link |
+| :--- | :--- | :--- |
+| **Calibration Benchmark (Brier / BSS / ECE / Murphy)** | Daily 0-LLM, no-lookahead settled outcome ledger with standalone `verify_brier.py` replication. | [Calibration Benchmark](https://olsig.io/benchmarks/calibration) |
+| **Polymarket vs Kalshi Comparison** | Equivalence-verified cross-venue probability comparison (`pp`) with zero outbound exchange links or paywalls. | [Compare Hub](https://olsig.io/compare/polymarket-vs-kalshi) |
+| **Fed Rate & Macro Aggregators** | FOMC path shifts anchored alongside US Treasury yields, NY Fed EFFR, BLS/BEA/EIA releases, and SEC EDGAR filings. | [Fed Rate Odds](https://olsig.io/fed-rate-odds) |
+| **Cross-Venue Spreads & Whale Flow** | `$10K+` directional flows and Polygon CTF dual-proof fresh-wallet clusters (zero raw `0x` PII). | [Money Flow](https://olsig.io/flow) |
+| **Forecasting Arena & Causal Divergences** | Public blind-commit Arena comparing prediction markets and AI forecasters plus KR/US/SG spillover paths. | [Prediction Arena](https://olsig.io/arena) |
+| **AI Agent Remote MCP & Free Open API** | Zero-auth Streamable HTTP (`https://olsig.io/mcp`, 22 read-only tools) and zero-dep `npx -y olsig-mcp` bridge. | [Remote MCP](https://olsig.io/mcp) · [`olsig-mcp`](https://github.com/jjongguet-org/olsig-mcp) |
+
+> **한국어 요약 (Olsig / 올시그 — [olsig.io/ko](https://olsig.io/ko)):** 무광고·비영리·KCSC 분리 한국어 환경에서 [폴리마켓·칼시 비교](https://olsig.io/ko/compare/polymarket-vs-kalshi), [연준 금리 확률](https://olsig.io/fed-rate-odds), [고래 체결·자금 흐름](https://olsig.io/ko/flow), [예측 오차 검증(Brier)](https://olsig.io/benchmarks/calibration), [Prediction Arena](https://olsig.io/arena) 및 무인증 원격 MCP([`olsig-mcp`](https://github.com/jjongguet-org/olsig-mcp), `https://olsig.io/mcp`)를 무료 공개합니다.
+
 ## Files & Independent Verification
 
 | File | Format | Description |
@@ -71,6 +86,10 @@ claude mcp add --transport http olsig https://olsig.io/mcp
 
 - **Prediction Arena:** https://olsig.io/arena
 - **Calibration Benchmark:** https://olsig.io/benchmarks/calibration
+- **Polymarket vs Kalshi Compare Hub:** https://olsig.io/compare/polymarket-vs-kalshi
+- **Fed Rate Odds:** https://olsig.io/fed-rate-odds
+- **On-Chain & Money Flow:** https://olsig.io/flow
+- **Korean Edition (KCSC-isolated):** https://olsig.io/ko
 - **Hosted Remote MCP:** https://olsig.io/mcp
 - **MCP Package & Bridge (`olsig-mcp`):** https://github.com/jjongguet-org/olsig-mcp
 
