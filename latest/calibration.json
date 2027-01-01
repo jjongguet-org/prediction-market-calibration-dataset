@@ -6,13 +6,13 @@
   "license_note": "Original Olsig charts, editorial copy, and computed calibration metrics are licensed under CC-BY-4.0; upstream exchange quotes are excluded and governed by their respective providers.",
   "terms_url": "https://olsig.io/terms#data-license",
   "canonical_url": "https://olsig.io/benchmarks/calibration",
-  "generated_at": "2026-12-31T13:30:50.000Z",
-  "as_of": "2026-12-31T13:30:55.000Z",
+  "generated_at": "2027-01-01T10:01:10.000Z",
+  "as_of": "2027-01-01T10:01:21.000Z",
   "week_label": "2026-W53",
   "overall": {
     "scope": "full_spectrum",
     "n_settled": 1333,
-    "unique_events": 4340,
+    "unique_events": 4346,
     "pending": null,
     "brier_score": 0.1162,
     "brier_skill_vs_coin": 0.5353,
@@ -71,7 +71,7 @@
       "label_en": "Kalshi",
       "label_ko": "칼시",
       "n_settled": 455,
-      "unique_events": 639,
+      "unique_events": 645,
       "brier_score": 0.0977,
       "brier_skill_vs_coin": 0.609,
       "ece": 0.0556,
@@ -83,7 +83,7 @@
     {
       "label": "full_spectrum",
       "n_settled": 1333,
-      "unique_events": 4340,
+      "unique_events": 4346,
       "brier_score": 0.1162,
       "brier_skill_vs_coin": 0.5353,
       "ece": 0.036,
@@ -493,15 +493,15 @@
     "window_start": "2025-12-30T17:20:46+00:00"
   },
   "vintage": {
-    "id": "2026-12-31",
-    "anchor": "vintage-2026-12-31",
-    "hash": "sha256:014add3844eb",
-    "url": "https://olsig.io/benchmarks/calibration#vintage-2026-12-31"
+    "id": "2027-01-01",
+    "anchor": "vintage-2027-01-01",
+    "hash": "sha256:0f79e96f5de9",
+    "url": "https://olsig.io/benchmarks/calibration#vintage-2027-01-01"
   },
   "citation": {
-    "oneLiner": "Olsig Weekly Calibration Benchmark (2026-12-31, sha256:014add3844eb, CC-BY-4.0 original analytics; upstream exchange quotes excluded): n=1,333 settled Polymarket & Kalshi claims, Brier=0.1162. https://olsig.io/benchmarks/calibration#vintage-2026-12-31",
-    "bibtex": "@misc{olsig_calibration_benchmark_2026,\n  author = {{Olsig Research Desk}},\n  title = {{Olsig Weekly Calibration Benchmark: Polymarket and Kalshi Brier Ledger (2026-12-31)}},\n  year = {2026},\n  howpublished = {\\url{https://olsig.io/benchmarks/calibration#vintage-2026-12-31}},\n  note = {Retrieved 2026-12-31T13:30:55.000Z; vintage sha256:014add3844eb; CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/) for original Olsig analytics/charts/metrics; upstream exchange quotes excluded (https://olsig.io/terms#data-license)}\n}",
-    "wikipedia": "{{cite web |url=https://olsig.io/benchmarks/calibration |title=Olsig Weekly Calibration Benchmark (2026-12-31) |website=Olsig |date=2026-12-31 |access-date=2026-12-31}}",
+    "oneLiner": "Olsig Weekly Calibration Benchmark (2027-01-01, sha256:0f79e96f5de9, CC-BY-4.0 original analytics; upstream exchange quotes excluded): n=1,333 settled Polymarket & Kalshi claims, Brier=0.1162. https://olsig.io/benchmarks/calibration#vintage-2027-01-01",
+    "bibtex": "@misc{olsig_calibration_benchmark_2027,\n  author = {{Olsig Research Desk}},\n  title = {{Olsig Weekly Calibration Benchmark: Polymarket and Kalshi Brier Ledger (2027-01-01)}},\n  year = {2027},\n  howpublished = {\\url{https://olsig.io/benchmarks/calibration#vintage-2027-01-01}},\n  note = {Retrieved 2027-01-01T10:01:21.000Z; vintage sha256:0f79e96f5de9; CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/) for original Olsig analytics/charts/metrics; upstream exchange quotes excluded (https://olsig.io/terms#data-license)}\n}",
+    "wikipedia": "{{cite web |url=https://olsig.io/benchmarks/calibration |title=Olsig Weekly Calibration Benchmark (2027-01-01) |website=Olsig |date=2027-01-01 |access-date=2027-01-01}}",
     "canonicalUrl": "https://olsig.io/benchmarks/calibration"
   }
 }
