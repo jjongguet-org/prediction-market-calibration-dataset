@@ -5,21 +5,22 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "terms_url": "https://olsig.io/terms#data-license",
   "canonical_url": "https://olsig.io/arena",
-  "as_of": "2027-01-01T10:01:27.000Z",
-  "as_of_date": "2027-01-01",
+  "as_of": "2027-01-02T08:01:42.000Z",
+  "as_of_date": "2027-01-02",
   "topic": "all",
   "horizon": "all",
   "fallback_mode": false,
   "wave2_readiness": {
-    "ai_settled_total": 0,
-    "ai_locked_open_total": 15,
+    "ai_settled_total": 3,
+    "ai_locked_open_total": 21,
     "target_min_settled": 20,
+    "ai_settled_distinct_markets": 1,
     "ready": false
   },
   "summary": {
     "total_settled": 1333,
-    "lookahead_violations": 0,
-    "total_open_locked": 55,
+    "lookahead_violations": 6,
+    "total_open_locked": 1,
     "leading_brier": 0.0977,
     "leading_skill": 0.609,
     "leading_forecaster_id": "kalshi",
@@ -29,10 +30,10 @@
     "accumulating_competitors_count": 4
   },
   "vintage": {
-    "id": "2027-01-01",
-    "anchor": "arena-vintage-2027-01-01",
-    "hash": "sha256:50462fcc2dc7",
-    "url": "https://olsig.io/arena#arena-vintage-2027-01-01"
+    "id": "2027-01-02",
+    "anchor": "arena-vintage-2027-01-02",
+    "hash": "sha256:921b98444d48",
+    "url": "https://olsig.io/arena#arena-vintage-2027-01-02"
   },
   "competitors": [
     {
@@ -50,10 +51,10 @@
       "ece": 0.0556,
       "log_loss": 0.3219,
       "n_settled": 455,
-      "open_locked_n": 14,
+      "open_locked_n": 0,
       "status": "settled",
-      "status_label_en": "Verified",
-      "status_label_ko": "검증 완료",
+      "status_label_en": "Settled",
+      "status_label_ko": "정산 완료",
       "commitment_sha256": "sha256:5f8ee236d269"
     },
     {
@@ -71,10 +72,10 @@
       "ece": 0.0412,
       "log_loss": 0.3836,
       "n_settled": 878,
-      "open_locked_n": 15,
+      "open_locked_n": 0,
       "status": "settled",
-      "status_label_en": "Verified",
-      "status_label_ko": "검증 완료",
+      "status_label_en": "Settled",
+      "status_label_ko": "정산 완료",
       "commitment_sha256": "sha256:1dbe0d40f065"
     },
     {
@@ -92,7 +93,7 @@
       "ece": null,
       "log_loss": null,
       "n_settled": 0,
-      "open_locked_n": 11,
+      "open_locked_n": 1,
       "status": "accumulating",
       "status_label_en": "Live Accumulating",
       "status_label_ko": "실시간 축적 중",
@@ -112,12 +113,12 @@
       "brier_skill_vs_coin": null,
       "ece": null,
       "log_loss": null,
-      "n_settled": 0,
-      "open_locked_n": 5,
+      "n_settled": 1,
+      "open_locked_n": 0,
       "status": "accumulating",
       "status_label_en": "Live Accumulating",
       "status_label_ko": "실시간 축적 중",
-      "commitment_sha256": "sha256:60a854836760"
+      "commitment_sha256": "sha256:0f761a36840b"
     },
     {
       "id": "claude",
@@ -133,12 +134,12 @@
       "brier_skill_vs_coin": null,
       "ece": null,
       "log_loss": null,
-      "n_settled": 0,
-      "open_locked_n": 5,
+      "n_settled": 1,
+      "open_locked_n": 0,
       "status": "accumulating",
       "status_label_en": "Live Accumulating",
       "status_label_ko": "실시간 축적 중",
-      "commitment_sha256": "sha256:0fa82422055c"
+      "commitment_sha256": "sha256:fc789ec037e3"
     },
     {
       "id": "gemini",
@@ -154,675 +155,15 @@
       "brier_skill_vs_coin": null,
       "ece": null,
       "log_loss": null,
-      "n_settled": 0,
-      "open_locked_n": 5,
+      "n_settled": 1,
+      "open_locked_n": 0,
       "status": "accumulating",
       "status_label_en": "Live Accumulating",
       "status_label_ko": "실시간 축적 중",
-      "commitment_sha256": "sha256:ece3ba4198a4"
+      "commitment_sha256": "sha256:aa7b2934b8d0"
     }
   ],
   "open_forecasts": [
-    {
-      "id": "live-lock:kalshi:kalshi_eod_16_01:KXSB-27-CIN",
-      "topic": "all",
-      "title_en": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 5.0% (2026-12-31)",
-      "title_ko": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 5.0% (2026-12-31)",
-      "resolves_at": "2026-2027",
-      "market_prob": 0.05,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:5f8ee236d269",
-      "internal_path": null,
-      "forecasters": [
-        "kalshi"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:3215012",
-      "topic": "macro",
-      "title_en": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "title_ko": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "resolves_at": "2027-01-28",
-      "market_prob": 0.095,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:ec0895aae6a0",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:7278006",
-      "topic": "tech",
-      "title_en": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
-      "title_ko": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
-      "resolves_at": "2027-02-01",
-      "market_prob": 0.345,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:70ec0ab8fc4d",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:7278008",
-      "topic": "tech",
-      "title_en": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
-      "title_ko": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
-      "resolves_at": "2027-02-01",
-      "market_prob": 0.635,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:34dfb8865762",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:7367036",
-      "topic": "all",
-      "title_en": "Will John Lee be the next Chief Executive of Hong Kong?",
-      "title_ko": "Will John Lee be the next Chief Executive of Hong Kong?",
-      "resolves_at": "2027-04-01",
-      "market_prob": 0.6,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:5f15cadc0b27",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:7929933",
-      "topic": "tech",
-      "title_en": "Next general-purpose Gemini model released by January 15, 2027?",
-      "title_ko": "Next general-purpose Gemini model released by January 15, 2027?",
-      "resolves_at": "2027-01-16",
-      "market_prob": 0.85,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:1dbe0d40f065",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "blind-blind-claude-2027-01-01-8b4c2e535179",
-      "topic": "all",
-      "title_en": "Will John Lee be the next Chief Executive of Hong Kong?",
-      "title_ko": "Will John Lee be the next Chief Executive of Hong Kong?",
-      "resolves_at": "2027-04-01",
-      "market_prob": 0.6,
-      "llm_consensus_prob": 0.85,
-      "divergence_pp": 25,
-      "commitment_sha256": "sha256:0fa82422055c",
-      "internal_path": null,
-      "forecasters": [
-        "claude"
-      ]
-    },
-    {
-      "id": "blind-blind-gemini-2027-01-01-8b4c2e535179",
-      "topic": "all",
-      "title_en": "Will John Lee be the next Chief Executive of Hong Kong?",
-      "title_ko": "Will John Lee be the next Chief Executive of Hong Kong?",
-      "resolves_at": "2027-04-01",
-      "market_prob": 0.6,
-      "llm_consensus_prob": 0.65,
-      "divergence_pp": 5,
-      "commitment_sha256": "sha256:ece3ba4198a4",
-      "internal_path": null,
-      "forecasters": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "blind-blind-gpt-2027-01-01-8b4c2e535179",
-      "topic": "all",
-      "title_en": "Will John Lee be the next Chief Executive of Hong Kong?",
-      "title_ko": "Will John Lee be the next Chief Executive of Hong Kong?",
-      "resolves_at": "2027-04-01",
-      "market_prob": 0.6,
-      "llm_consensus_prob": 0.68,
-      "divergence_pp": 8,
-      "commitment_sha256": "sha256:60a854836760",
-      "internal_path": null,
-      "forecasters": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "blind-blind-claude-2027-01-01-47e9b43af9ab",
-      "topic": "equities",
-      "title_en": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
-      "title_ko": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
-      "resolves_at": "2027-01-05",
-      "market_prob": 0.2175,
-      "llm_consensus_prob": 0.03,
-      "divergence_pp": -18.8,
-      "commitment_sha256": "sha256:5411e88c5af3",
-      "internal_path": null,
-      "forecasters": [
-        "claude"
-      ]
-    },
-    {
-      "id": "blind-blind-gemini-2027-01-01-47e9b43af9ab",
-      "topic": "equities",
-      "title_en": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
-      "title_ko": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
-      "resolves_at": "2027-01-05",
-      "market_prob": 0.2175,
-      "llm_consensus_prob": 0.01,
-      "divergence_pp": -20.8,
-      "commitment_sha256": "sha256:821d479e7792",
-      "internal_path": null,
-      "forecasters": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "blind-blind-gpt-2027-01-01-47e9b43af9ab",
-      "topic": "equities",
-      "title_en": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
-      "title_ko": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
-      "resolves_at": "2027-01-05",
-      "market_prob": 0.2175,
-      "llm_consensus_prob": 0.01,
-      "divergence_pp": -20.8,
-      "commitment_sha256": "sha256:b8fa48fc11a2",
-      "internal_path": null,
-      "forecasters": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "blind-blind-claude-2027-01-01-73f149ff71eb",
-      "topic": "macro",
-      "title_en": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "title_ko": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "resolves_at": "2027-01-28",
-      "market_prob": 0.895,
-      "llm_consensus_prob": 0.03,
-      "divergence_pp": -86.5,
-      "commitment_sha256": "sha256:eb8e30d70927",
-      "internal_path": null,
-      "forecasters": [
-        "claude"
-      ]
-    },
-    {
-      "id": "blind-blind-gemini-2027-01-01-73f149ff71eb",
-      "topic": "macro",
-      "title_en": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "title_ko": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "resolves_at": "2027-01-28",
-      "market_prob": 0.895,
-      "llm_consensus_prob": 0.06,
-      "divergence_pp": -83.5,
-      "commitment_sha256": "sha256:d01ac7b56cb0",
-      "internal_path": null,
-      "forecasters": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "blind-blind-gpt-2027-01-01-73f149ff71eb",
-      "topic": "macro",
-      "title_en": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "title_ko": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "resolves_at": "2027-01-28",
-      "market_prob": 0.895,
-      "llm_consensus_prob": 0.07,
-      "divergence_pp": -82.5,
-      "commitment_sha256": "sha256:bfce45cb115c",
-      "internal_path": null,
-      "forecasters": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "blind-blind-claude-2027-01-01-851478003a88",
-      "topic": "all",
-      "title_en": "Will Trump not sign the chip export bill by January 8?",
-      "title_ko": "Will Trump not sign the chip export bill by January 8?",
-      "resolves_at": "2027-01-09",
-      "market_prob": 0.9275,
-      "llm_consensus_prob": 0.75,
-      "divergence_pp": -17.8,
-      "commitment_sha256": "sha256:846f0ba0b4d3",
-      "internal_path": null,
-      "forecasters": [
-        "claude"
-      ]
-    },
-    {
-      "id": "blind-blind-gemini-2027-01-01-851478003a88",
-      "topic": "all",
-      "title_en": "Will Trump not sign the chip export bill by January 8?",
-      "title_ko": "Will Trump not sign the chip export bill by January 8?",
-      "resolves_at": "2027-01-09",
-      "market_prob": 0.9275,
-      "llm_consensus_prob": 0.85,
-      "divergence_pp": -7.8,
-      "commitment_sha256": "sha256:dd7cd6fa6ce1",
-      "internal_path": null,
-      "forecasters": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "blind-blind-gpt-2027-01-01-851478003a88",
-      "topic": "all",
-      "title_en": "Will Trump not sign the chip export bill by January 8?",
-      "title_ko": "Will Trump not sign the chip export bill by January 8?",
-      "resolves_at": "2027-01-09",
-      "market_prob": 0.9275,
-      "llm_consensus_prob": 0.78,
-      "divergence_pp": -14.8,
-      "commitment_sha256": "sha256:cc9bfd2401d6",
-      "internal_path": null,
-      "forecasters": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "blind-blind-claude-2027-01-01-8b711638db98",
-      "topic": "tech",
-      "title_en": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-      "title_ko": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-      "resolves_at": "2027-02-01",
-      "market_prob": 0.505,
-      "llm_consensus_prob": 0.25,
-      "divergence_pp": -25.5,
-      "commitment_sha256": "sha256:5b5e53356add",
-      "internal_path": null,
-      "forecasters": [
-        "claude"
-      ]
-    },
-    {
-      "id": "blind-blind-gemini-2027-01-01-8b711638db98",
-      "topic": "tech",
-      "title_en": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-      "title_ko": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-      "resolves_at": "2027-02-01",
-      "market_prob": 0.505,
-      "llm_consensus_prob": 0.18,
-      "divergence_pp": -32.5,
-      "commitment_sha256": "sha256:427b48cb57ba",
-      "internal_path": null,
-      "forecasters": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "blind-blind-gpt-2027-01-01-8b711638db98",
-      "topic": "tech",
-      "title_en": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-      "title_ko": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-      "resolves_at": "2027-02-01",
-      "market_prob": 0.505,
-      "llm_consensus_prob": 0.43,
-      "divergence_pp": -7.5,
-      "commitment_sha256": "sha256:4f9331b71465",
-      "internal_path": null,
-      "forecasters": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "live-lock:kalshi:kalshi_eod_16_01:KXLLM1-26DEC31-GOOG",
-      "topic": "equities",
-      "title_en": "Kalshi 17 CFR 16.01 EOD (KXLLM1): Kalshi EOD Contract (KXLLM1) 13.5% (2026-12-30)",
-      "title_ko": "Kalshi 17 CFR 16.01 EOD (KXLLM1): Kalshi EOD Contract (KXLLM1) 13.5% (2026-12-30)",
-      "resolves_at": "2026-2027",
-      "market_prob": 0.135,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:c56655dc295b",
-      "internal_path": null,
-      "forecasters": [
-        "kalshi"
-      ]
-    },
-    {
-      "id": "live-lock:kalshi:kalshi_eod_16_01:KXLLM1-26DEC31-OAI",
-      "topic": "tech",
-      "title_en": "Kalshi 17 CFR 16.01 EOD (KXLLM1): OpenAI Milestone 84.5% (2026-12-30)",
-      "title_ko": "Kalshi 17 CFR 16.01 EOD (KXLLM1): OpenAI Milestone 84.5% (2026-12-30)",
-      "resolves_at": "2026-2027",
-      "market_prob": 0.845,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:b8f8180e97a5",
-      "internal_path": null,
-      "forecasters": [
-        "kalshi"
-      ]
-    },
-    {
-      "id": "live-lock:kalshi:kalshi_eod_16_01:KXSB-27-MIN",
-      "topic": "all",
-      "title_en": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 2.5% (2026-12-30)",
-      "title_ko": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 2.5% (2026-12-30)",
-      "resolves_at": "2026-2027",
-      "market_prob": 0.025,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:f0712dd2a1ce",
-      "internal_path": null,
-      "forecasters": [
-        "kalshi"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:3215013",
-      "topic": "macro",
-      "title_en": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "title_ko": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "resolves_at": "2027-01-28",
-      "market_prob": 0.895,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:132482b198af",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:6072056",
-      "topic": "equities",
-      "title_en": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
-      "title_ko": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
-      "resolves_at": "2027-01-05",
-      "market_prob": 0.2175,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:d8cb0cc821fe",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:7278007",
-      "topic": "tech",
-      "title_en": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-      "title_ko": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-      "resolves_at": "2027-02-01",
-      "market_prob": 0.505,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:fb54f497cf48",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:7278009",
-      "topic": "tech",
-      "title_en": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
-      "title_ko": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
-      "resolves_at": "2027-02-01",
-      "market_prob": 0.785,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:52ff9a827547",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:7504242",
-      "topic": "tech",
-      "title_en": "Next Grok Model (4.8+) released by December 31, 2026?",
-      "title_ko": "Next Grok Model (4.8+) released by December 31, 2026?",
-      "resolves_at": "2027-01-01",
-      "market_prob": 0.605,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:55142c7f5542",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:7508651",
-      "topic": "all",
-      "title_en": "Will Ethereum reach $1,700 in December?",
-      "title_ko": "Will Ethereum reach $1,700 in December?",
-      "resolves_at": "2027-01-01",
-      "market_prob": 0.105,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:905c0f96d8dc",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:7518574",
-      "topic": "tech",
-      "title_en": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
-      "title_ko": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
-      "resolves_at": "2027-01-01",
-      "market_prob": 0.415,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:5e23604d67aa",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:7580708",
-      "topic": "all",
-      "title_en": "Will Bitcoin reach $52,500 in December?",
-      "title_ko": "Will Bitcoin reach $52,500 in December?",
-      "resolves_at": "2027-01-01",
-      "market_prob": 0.125,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:dbefc24aec99",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:7987148",
-      "topic": "all",
-      "title_en": "Will Trump not sign the chip export bill by January 8?",
-      "title_ko": "Will Trump not sign the chip export bill by January 8?",
-      "resolves_at": "2027-01-09",
-      "market_prob": 0.9275,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:6298afa36aec",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "live-lock:polymarket:8013842",
-      "topic": "all",
-      "title_en": "Will Ethereum dip to $1,500 in December?",
-      "title_ko": "Will Ethereum dip to $1,500 in December?",
-      "resolves_at": "2027-01-01",
-      "market_prob": 0.72,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:b360695a11c5",
-      "internal_path": null,
-      "forecasters": [
-        "polymarket"
-      ]
-    },
-    {
-      "id": "live-lock:kalshi:kalshi_eod_16_01:KXSB-27-BUF",
-      "topic": "all",
-      "title_en": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 19.5% (2026-12-29)",
-      "title_ko": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 19.5% (2026-12-29)",
-      "resolves_at": "2026-2027",
-      "market_prob": 0.195,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:92ae86f0dff8",
-      "internal_path": null,
-      "forecasters": [
-        "kalshi"
-      ]
-    },
-    {
-      "id": "live-lock:kalshi:kalshi_eod_16_01:KXSB-27-CAR",
-      "topic": "all",
-      "title_en": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 1.5% (2026-12-29)",
-      "title_ko": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 1.5% (2026-12-29)",
-      "resolves_at": "2026-2027",
-      "market_prob": 0.015,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:6159c98637e5",
-      "internal_path": null,
-      "forecasters": [
-        "kalshi"
-      ]
-    },
-    {
-      "id": "live-lock:kalshi:kalshi_eod_16_01:KXSB-27-CHI",
-      "topic": "all",
-      "title_en": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 9.5% (2026-12-29)",
-      "title_ko": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 9.5% (2026-12-29)",
-      "resolves_at": "2026-2027",
-      "market_prob": 0.095,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:8c6b8ec59793",
-      "internal_path": null,
-      "forecasters": [
-        "kalshi"
-      ]
-    },
-    {
-      "id": "live-lock:kalshi:kalshi_eod_16_01:KXSB-27-DEN",
-      "topic": "all",
-      "title_en": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 3.5% (2026-12-29)",
-      "title_ko": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 3.5% (2026-12-29)",
-      "resolves_at": "2026-2027",
-      "market_prob": 0.035,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:e29676302860",
-      "internal_path": null,
-      "forecasters": [
-        "kalshi"
-      ]
-    },
-    {
-      "id": "live-lock:kalshi:kalshi_eod_16_01:KXSB-27-DET",
-      "topic": "all",
-      "title_en": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 4.5% (2026-12-29)",
-      "title_ko": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 4.5% (2026-12-29)",
-      "resolves_at": "2026-2027",
-      "market_prob": 0.045,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:58965e852381",
-      "internal_path": null,
-      "forecasters": [
-        "kalshi"
-      ]
-    },
-    {
-      "id": "live-lock:kalshi:kalshi_eod_16_01:KXSB-27-KC",
-      "topic": "all",
-      "title_en": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 7.5% (2026-12-29)",
-      "title_ko": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 7.5% (2026-12-29)",
-      "resolves_at": "2026-2027",
-      "market_prob": 0.075,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:c730c7d2f8a2",
-      "internal_path": null,
-      "forecasters": [
-        "kalshi"
-      ]
-    },
-    {
-      "id": "live-lock:kalshi:kalshi_eod_16_01:KXSB-27-LAR",
-      "topic": "all",
-      "title_en": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 1.0% (2026-12-29)",
-      "title_ko": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 1.0% (2026-12-29)",
-      "resolves_at": "2026-2027",
-      "market_prob": 0.01,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:7a1e89eed3f1",
-      "internal_path": null,
-      "forecasters": [
-        "kalshi"
-      ]
-    },
-    {
-      "id": "live-lock:kalshi:kalshi_eod_16_01:KXSB-27-NYG",
-      "topic": "all",
-      "title_en": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 1.5% (2026-12-29)",
-      "title_ko": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 1.5% (2026-12-29)",
-      "resolves_at": "2026-2027",
-      "market_prob": 0.015,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:a0bcc5d49374",
-      "internal_path": null,
-      "forecasters": [
-        "kalshi"
-      ]
-    },
-    {
-      "id": "live-lock:kalshi:kalshi_eod_16_01:KXSB-27-SEA",
-      "topic": "all",
-      "title_en": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 7.5% (2026-12-29)",
-      "title_ko": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 7.5% (2026-12-29)",
-      "resolves_at": "2026-2027",
-      "market_prob": 0.075,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:90b896f7de24",
-      "internal_path": null,
-      "forecasters": [
-        "kalshi"
-      ]
-    },
-    {
-      "id": "live-lock:kalshi:kalshi_eod_16_01:KXSB-27-SF",
-      "topic": "all",
-      "title_en": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 28.5% (2026-12-29)",
-      "title_ko": "Kalshi 17 CFR 16.01 EOD (KXSB): Kalshi EOD Contract (KXSB) 28.5% (2026-12-29)",
-      "resolves_at": "2026-2027",
-      "market_prob": 0.285,
-      "llm_consensus_prob": null,
-      "divergence_pp": null,
-      "commitment_sha256": "sha256:e84d51ebc572",
-      "internal_path": null,
-      "forecasters": [
-        "kalshi"
-      ]
-    },
     {
       "id": "live-lock:nyfed_recession:nyfed:recession_prob",
       "topic": "macro",

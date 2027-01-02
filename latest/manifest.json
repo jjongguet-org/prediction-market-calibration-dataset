@@ -4,23 +4,23 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "terms_url": "https://olsig.io/terms#data-license",
   "governance_policy_version": "2026-12-28.v7",
-  "as_of": "2027-01-01T10:01:21.000Z",
+  "as_of": "2027-01-02T09:31:10.000Z",
   "week_label": "2026-W53",
   "calibration_vintage": {
-    "id": "2027-01-01",
-    "anchor": "vintage-2027-01-01",
-    "hash": "sha256:0f79e96f5de9",
-    "url": "https://olsig.io/benchmarks/calibration#vintage-2027-01-01"
+    "id": "2027-01-02",
+    "anchor": "vintage-2027-01-02",
+    "hash": "sha256:f08a47dec125",
+    "url": "https://olsig.io/benchmarks/calibration#vintage-2027-01-02"
   },
   "arena_vintage": {
-    "id": "2027-01-01",
-    "anchor": "arena-vintage-2027-01-01",
-    "hash": "sha256:50462fcc2dc7",
-    "url": "https://olsig.io/arena#arena-vintage-2027-01-01"
+    "id": "2027-01-02",
+    "anchor": "arena-vintage-2027-01-02",
+    "hash": "sha256:921b98444d48",
+    "url": "https://olsig.io/arena#arena-vintage-2027-01-02"
   },
   "summary": {
     "n_settled": 1333,
-    "unique_events": 4346,
+    "unique_events": 4351,
     "brier_score": 0.1162,
     "brier_skill_vs_coin": 0.5353,
     "ece": 0.036,
@@ -50,21 +50,21 @@
   },
   "files": {
     "latest/arena.csv": {
-      "sha256": "e143da2deb532d0f2028112f652de3d29e90edc0e6f0900adbc891157811736b",
-      "bytes": 12545,
-      "rows": 51
+      "sha256": "86fef4290e0a4a05d86233958e0893bd1c73d8bdf455ead62af8ccae8e27b5d6",
+      "bytes": 1510,
+      "rows": 7
     },
     "latest/arena.json": {
-      "sha256": "63be07029f3a199b2b45bb540ff1500fe1e4ffe80a96904a0d814bc449073f80",
-      "bytes": 28116
+      "sha256": "b757277a06785e863d4e37e8e82c7eac827d22bd288bcc1eec94ebdafef2215e",
+      "bytes": 5225
     },
     "latest/calibration.csv": {
-      "sha256": "0ba2bbf9b4e47baeb3e342817b18628cb32fe7eec27eec81288db1806d058f22",
+      "sha256": "8857acea54faa32c89fe86b3c2a81e7671d25015031f042c69d1320000b6ba08",
       "bytes": 5956,
       "rows": 41
     },
     "latest/calibration.json": {
-      "sha256": "25ad20debd33b8d14afea2853493cd45d58ca4293d06c2836270c5ff6cf5a09b",
+      "sha256": "eab9a6b9edecc6dd4a98ad6b08bb3316016bc895ebceca6854f0236f70997499",
       "bytes": 13444
     },
     "latest/track_record.csv": {
